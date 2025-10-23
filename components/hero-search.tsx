@@ -82,7 +82,7 @@ export function HeroSearch() {
                   <label className="text-xs font-medium text-muted-foreground block">Origen</label>
                   <Input
                     placeholder="¿Desde dónde?"
-                    className="border-0 p-0 h-auto focus-visible:ring-0 text-sm bg-transparent"
+                    className="border-0 py-1 px-2 h-auto focus-visible:ring-0 text-sm bg-transparent"
                     value={origin}
                     onChange={(e) => setOrigin(e.target.value)}
                   />
@@ -95,7 +95,7 @@ export function HeroSearch() {
                   <label className="text-xs font-medium text-muted-foreground block">Destino</label>
                   <Input
                     placeholder="¿A dónde vas?"
-                    className="border-0 p-0 h-auto focus-visible:ring-0 text-sm bg-transparent"
+                    className="border-0 py-1 px-2 h-auto focus-visible:ring-0 text-sm bg-transparent"
                     value={destination}
                     onChange={(e) => setDestination(e.target.value)}
                   />
@@ -108,7 +108,7 @@ export function HeroSearch() {
                   <label className="text-xs font-medium text-muted-foreground block">Fecha del servicio</label>
                   <Input
                     type="date"
-                    className="border-0 p-0 h-auto focus-visible:ring-0 text-sm bg-transparent date-input"
+                    className="border-0 py-1 px-2 h-auto focus-visible:ring-0 text-sm bg-transparent date-input"
                     value={checkIn}
                     onChange={(e) => setCheckIn(e.target.value)}
                   />
@@ -122,7 +122,7 @@ export function HeroSearch() {
                   <Input
                     type="number"
                     placeholder="2"
-                    className="border-0 p-0 h-auto focus-visible:ring-0 text-sm bg-transparent number-input"
+                    className="border-0 py-1 px-2 h-auto focus-visible:ring-0 text-sm bg-transparent number-input"
                     value={guests}
                     onChange={(e) => setGuests(e.target.value)}
                     min="1"
@@ -138,7 +138,7 @@ export function HeroSearch() {
                   <label className="text-xs font-medium text-muted-foreground block">Destino</label>
                   <Input
                     placeholder="¿A dónde vas?"
-                    className="border-0 p-0 h-auto focus-visible:ring-0 text-sm bg-transparent"
+                    className="border-0 py-1 px-2 h-auto focus-visible:ring-0 text-sm bg-transparent"
                     value={destination}
                     onChange={(e) => setDestination(e.target.value)}
                   />
@@ -153,7 +153,7 @@ export function HeroSearch() {
                   </label>
                   <Input
                     type="date"
-                    className="border-0 p-0 h-auto focus-visible:ring-0 text-sm bg-transparent date-input"
+                    className="border-0 py-1 px-2 h-auto focus-visible:ring-0 text-sm bg-transparent date-input"
                     value={checkIn}
                     onChange={(e) => setCheckIn(e.target.value)}
                   />
@@ -167,7 +167,7 @@ export function HeroSearch() {
                     <label className="text-xs font-medium text-muted-foreground block">Salida</label>
                     <Input
                       type="date"
-                      className="border-0 p-0 h-auto focus-visible:ring-0 text-sm bg-transparent date-input"
+                      className="border-0 py-1 px-2 h-auto focus-visible:ring-0 text-sm bg-transparent date-input"
                       value={checkOut}
                       onChange={(e) => setCheckOut(e.target.value)}
                     />
@@ -184,7 +184,7 @@ export function HeroSearch() {
                   <Input
                     type="number"
                     placeholder="2"
-                    className="border-0 p-0 h-auto focus-visible:ring-0 text-sm bg-transparent number-input"
+                    className="border-0 py-1 px-2 h-auto focus-visible:ring-0 text-sm bg-transparent number-input"
                     value={guests}
                     onChange={(e) => setGuests(e.target.value)}
                     min="1"

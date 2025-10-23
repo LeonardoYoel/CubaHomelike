@@ -11,7 +11,7 @@ import { ConditionalLayout } from "@/components/conditional-layout"
 export const metadata: Metadata = {
   title: "CubaHomelike - Descubre la auténtica Cuba",
   description: "Alojamientos únicos, experiencias inolvidables y transporte confiable en Cuba",
-  generator: "v0.app",
+  generator: "cubahomelike",
 }
 
 export default function RootLayout({
