@@ -1,7 +1,10 @@
+import { Header } from "@/components/header"
+import { Footer } from "@/components/footer"
 
 export default function TermsPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <Header />
       <main className="flex-1 bg-background">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12 max-w-4xl">
           <h1 className="text-4xl font-bold text-foreground mb-8">Términos y Condiciones</h1>
@@ -139,6 +142,7 @@ export default function TermsPage() {
           </div>
         </div>
       </main>
+      <Footer />
     </div>
   )
 }

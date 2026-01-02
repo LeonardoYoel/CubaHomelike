@@ -23,8 +23,6 @@ export default function LoginPage() {
     e.preventDefault()
     setIsLoading(true)
 
-    console.log('hola');
-
     // Simulación de login
     setTimeout(() => {
       setIsLoading(false)
